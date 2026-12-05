@@ -1,0 +1,15 @@
+<Solution>
+  <Folder Name="/exercises/">
+    <Project Path="exercises/ATM/ATM.csproj" />
+    <Project Path="exercises/BibliotecaPrueba/Biblioteca.csproj" />
+    <Project Path="exercises/GuessTheNumber/GuessTheNumber.csproj" />
+    <Project Path="exercises/Gym/Gym.csproj" />
+    <Project Path="exercises/Library/Library.csproj" />
+    <Project Path="exercises/MultimediaCatalog/MultimediaCatalog.csproj" />
+    <Project Path="exercises/Parking/Parking.csproj" />
+    <Project Path="exercises/Restaurant/Restaurant.csproj" />
+    <Project Path="exercises/Shop/Shop.csproj" />
+    <Project Path="exercises/StreamingPlatform/StreamingPlatform.csproj" />
+    <Project Path="exercises/Videogame/Videogame.csproj" />
+  </Folder>
+</Solution>
